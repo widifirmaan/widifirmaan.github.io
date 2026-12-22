@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T23:29:19.315Z",
+  "lastUpdated": "2026-12-22T21:50:08.998Z",
   "total": 10,
   "projects": [
     {
@@ -196,19 +196,19 @@
       "desc": "<div class=\"readme-content\">\n        Loading detail...\n    </div>\n    <div style=\"display: flex; gap: 1rem; margin-top: 2rem;\">\n        <a href=\"https://github.com/widifirmaan/javascript-aio-tools\" target=\"_blank\" class=\"cta-btn\" style=\"font-size: 0.8rem; padding: 0.6rem 1.2rem;\">Source Code</a>\n        <a href=\"https://tools.widifirmaan.web.id\" target=\"_blank\" class=\"cta-btn\" style=\"font-size: 0.8rem; padding: 0.6rem 1.2rem; background: var(--accent-color);\">Live Demo</a>\n    </div>"
     },
     {
-      "name": "iphone-fluent-windows",
-      "title": "IPHONE FLUENT WINDOWS",
+      "name": "ifluent-iphone-sync",
+      "title": "IFLUENT IPHONE SYNC",
       "tech": "C#",
       "description": "Native WinUI 3 iPhone mirroring, remote HID control, bidirectional clipboard, ANCS notifications, and Tailscale support for Windows",
-      "html_url": "https://github.com/widifirmaan/iphone-fluent-windows",
+      "html_url": "https://github.com/widifirmaan/ifluent-iphone-sync",
       "homepage": "",
       "images": [
-        "https://opengraph.githubassets.com/1/widifirmaan/iphone-fluent-windows"
+        "https://opengraph.githubassets.com/1/widifirmaan/ifluent-iphone-sync"
       ],
       "badges": [],
       "badgeHtml": "<p>C#</p>",
       "fullReadme": "",
-      "desc": "<div class=\"readme-content\">\n        Native WinUI 3 iPhone mirroring, remote HID control, bidirectional clipboard, ANCS notifications, and Tailscale support for Windows\n    </div>\n    <div style=\"display: flex; gap: 1rem; margin-top: 2rem;\">\n        <a href=\"https://github.com/widifirmaan/iphone-fluent-windows\" target=\"_blank\" class=\"cta-btn\" style=\"font-size: 0.8rem; padding: 0.6rem 1.2rem;\">Source Code</a>\n        \n    </div>"
+      "desc": "<div class=\"readme-content\">\n        Native WinUI 3 iPhone mirroring, remote HID control, bidirectional clipboard, ANCS notifications, and Tailscale support for Windows\n    </div>\n    <div style=\"display: flex; gap: 1rem; margin-top: 2rem;\">\n        <a href=\"https://github.com/widifirmaan/ifluent-iphone-sync\" target=\"_blank\" class=\"cta-btn\" style=\"font-size: 0.8rem; padding: 0.6rem 1.2rem;\">Source Code</a>\n        \n    </div>"
     }
   ]
 }
